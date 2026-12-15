@@ -1,0 +1,42 @@
+[
+  {
+    "id": "P001",
+    "name": "Arabica Coffee Beans",
+    "category": "Beverages",
+    "price": 14.99,
+    "unit": "12 oz bag",
+    "description": "Medium roast whole bean coffee with notes of chocolate and caramel."
+  },
+  {
+    "id": "P002",
+    "name": "Ceramic Mug",
+    "category": "Home",
+    "price": 9.5,
+    "unit": "each",
+    "description": "12 oz handmade ceramic mug, microwave and dishwasher safe."
+  },
+  {
+    "id": "P003",
+    "name": "Green Tea",
+    "category": "Beverages",
+    "price": 7.99,
+    "unit": "20 bags",
+    "description": "Organic sencha green tea, light and refreshing."
+  },
+  {
+    "id": "P004",
+    "name": "Notebook",
+    "category": "Stationery",
+    "price": 6.25,
+    "unit": "each",
+    "description": "A5 lined notebook, 160 pages, recycled paper."
+  },
+  {
+    "id": "P005",
+    "name": "Beeswax Candle",
+    "category": "Home",
+    "price": 12.0,
+    "unit": "each",
+    "description": "Natural beeswax candle with a clean burn, approximately 30 hours."
+  }
+]

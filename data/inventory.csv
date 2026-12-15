@@ -1,0 +1,6 @@
+product_id,product_name,quantity,reorder_level,location,last_updated
+P001,Arabica Coffee Beans,42,10,Shelf A1,2026-05-20
+P002,Ceramic Mug,8,5,Shelf B2,2026-05-20
+P003,Green Tea,0,15,Shelf A2,2026-05-19
+P004,Notebook,25,10,Shelf C1,2026-05-18
+P005,Beeswax Candle,3,5,Shelf B1,2026-05-20

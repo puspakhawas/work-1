@@ -1,0 +1,36 @@
+{
+  "name": "smallbiz-mcp-server",
+  "version": "1.0.0",
+  "description": "A small-business MCP server with product lookup, stock checking, and to-do tools.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "smallbiz-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "small-business",
+    "inventory",
+    "todo"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
